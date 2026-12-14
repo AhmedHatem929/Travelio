@@ -1,0 +1,40 @@
+/* RTL typography & targeted directional adjustments */
+html[dir="rtl"] body {
+  font-family: var(--sans-ar);
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] .serif {
+  font-family: var(--sans-ar);
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+
+html[dir="rtl"] .kicker {
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .home-hero-copy h1 {
+  max-width: 16ch;
+}
+
+@media print {
+  .header,
+  .footer,
+  .no-print,
+  .toast-stack {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  .page {
+    padding: 0;
+  }
+}
+

@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+appsettings.Local.json
+App_Data/
+*.db
+*.sqlite
+TestResults/
+**/.env
+**/.env.*
+!**/.env.example
